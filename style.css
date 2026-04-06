@@ -1,0 +1,288 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #161616;
+  color: #ffffff;
+}
+
+/* CONTAINER */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 40px auto;
+  border: 2px solid #710014;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+/* HEADER LINK */
+.header-link {
+  border: 2px solid #710014;
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-link a {
+  color: #B38F6F;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.hero img {
+  width: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.hero-text h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 14px;
+  color: #cfcfcf;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+/* BOX GENERAL */
+.box {
+  position: relative;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+/* BOX BASE */
+.box {
+  position: relative;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+/* HEADER (LABEL ATAS) */
+.box-header {
+width: 100%;
+  top: -15px;
+  left: 15px;
+  padding: 10px 15px;
+  font-weight: bold;
+  border-radius: 8px 8px 0 0;
+  font-size: 14px;
+}
+
+/* CONTENT */
+.box-content {
+  background-color: #161616;
+  padding: 25px;
+  border-radius: 0 0 10px 10px;
+}
+
+/* DO STYLE */
+.do .box-content {
+  border: 2px solid #B38F6F;
+}
+
+.do-header {
+  background-color: #B38F6F;
+  color: #000;
+}
+
+/* DON'T STYLE */
+.dont .box-content {
+  border: 2px solid #710014;
+}
+
+.dont-header {
+  background-color: #710014;
+  color: #fff;
+}
+
+/* LIST */
+.box-content ul {
+  padding-left: 20px;
+}
+
+.box-content li {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #dcdcdc;
+  line-height: 1.5;
+}
+/* DO */
+.do {
+  background-color: #B38F6F;
+  color: #000;
+}
+
+.do h2 {
+  margin-bottom: 10px;
+}
+
+.do ul {
+  padding-left: 20px;
+}
+
+.do li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+/* DON'T */
+.dont {
+  border: 2px solid #710014;
+}
+
+.dont h2 {
+  background-color: #710014;
+  padding: 8px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.dont ul {
+  padding-left: 20px;
+}
+
+.dont li {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #dcdcdc;
+}
+
+/* NOTE */
+.note {
+  margin-top: 20px;
+}
+
+.note h3 {
+  display: inline-block;
+  background-color: #B38F6F;
+  color: #000;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.note p {
+  font-size: 13px;
+  color: #bdbdbd;
+  line-height: 1.5;
+}
+/* DO */
+.do .box-header {
+  background-color: #B38F6F;
+  color: #000;
+}
+
+.do .box-content {
+  border: 2px solid #B38F6F;
+  border-top: none; /* biar nyatu sama header */
+}
+
+/* DON'TS */
+.dont .box-header {
+  background-color: #710014;
+  color: #fff;
+}
+
+.dont .box-content {
+  border: 2px solid #710014;
+  border-top: none;
+}
+
+/* ===================== */
+/* MOBILE (<= 768px) */
+/* ===================== */
+@media (max-width: 768px) {
+
+  .container {
+  width: 80%;
+  max-width: 1000px;
+  margin: 40px auto;
+
+  padding: 20px;          /* ⬅️ ini yang bikin gak mepet */
+  border: 2px solid #710014;
+  border-radius: 12px;
+}
+
+  /* HEADER LINK */
+  .header-link {
+    font-size: 12px;
+    padding: 8px 10px;
+    word-break: break-all; /* biar link gak keluar */
+  }
+
+  /* HERO */
+  .hero {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero img {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .hero-text h1 {
+    font-size: 22px;
+  }
+
+  .hero-text p {
+    font-size: 13px;
+  }
+
+  /* BOX */
+  .box-header {
+    font-size: 13px;
+    padding: 8px;
+    text-align: center;
+  }
+
+  .box-content {
+    padding: 15px;
+  }
+
+  .box-content li {
+    font-size: 13px;
+  }
+
+  /* NOTE */
+  .note h3 {
+    font-size: 13px;
+  }
+
+  .note p {
+    font-size: 12px;
+  }
+}
+/* Smooth spacing + readability */
+@media (max-width: 768px) {
+  body {
+    line-height: 1.6;
+  }
+
+  .box {
+    margin-bottom: 20px;
+  }
+
+  .box-content ul {
+    padding-left: 18px;
+  }
+}
